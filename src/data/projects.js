@@ -69,12 +69,12 @@ export const dungeonForge = {
 export const keelAndCrown = {
   id: 'keel-and-crown',
   title: 'Keel & Crown',
-  role: 'Physics vehicle sandbox in Unity 6, my current project',
+  role: 'First-person airship trading and combat sandbox',
   status: 'In development',
   period: 'Since November 2026',
   paragraphs: [
-    'Airships and wagons built from swappable parts. Every hull is a physics body with sockets, and each sail, lift cell, engine and wheel pushes from where it sits, so listing, sag and swing come out of the physics rather than special-case code.',
-    'Working so far: flight through a procedural wind field, a drivable wagon, walking the deck, helm and cannon stations, part damage and boarding between vehicles. Headless test scenarios drive the vehicles and log telemetry for tuning.',
+    'Captain a floating ship in first person. It is your home, your weapon and your progression: you never design a hull, you buy or capture one and fill its slots, and every part trades lift, weight and power against the rest.',
+    'Built so far: flight through a procedural wind field, walking the deck while the ship flies, helm and cannon stations, and part damage. Every part pushes from where it sits, so when a lift cell is destroyed the ship lists toward the gap and starts to sink.',
   ],
   stack: ['Unity 6', 'C#', 'URP', 'Rigidbody physics', 'Input System'],
   link: { label: 'Follow the code', href: 'https://github.com/alexhaloETH/keel-and-crown' },
@@ -83,8 +83,8 @@ export const keelAndCrown = {
     poster: '/media/keel-and-crown-poster.jpg',
     width: 960,
     height: 540,
-    label: 'Keel & Crown collision tests: a Skiff ramming a wagon, a wagon T-bone and a Skiff landing on a wagon',
-    caption: 'Rendered from the automated collision tests: a ram, a T-bone and a landing. 13 seconds, no sound.',
+    label: 'Keel & Crown: flying a Skiff from the helm, then its starboard lift cell is destroyed and the ship lists and sinks',
+    caption: 'At the helm of a Skiff, then the starboard lift cell goes and the ship lists and sinks. 14 seconds, no sound.',
   },
 };
 
