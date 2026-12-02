@@ -99,8 +99,7 @@ export default function Work() {
           <DemoVideo id="dungeon-forge-demo" video={dungeonForge.video} />
         </article>
 
-        <article className="feature" aria-labelledby="keel-and-crown-title">
-          <DemoVideo id="keel-and-crown-demo" video={keelAndCrown.video} />
+        <article className="feature feature-alt" aria-labelledby="keel-and-crown-title">
           <div className="feature-body">
             <p className="meta">
               <span className="chip chip-quiet">{keelAndCrown.status}</span>
@@ -123,6 +122,7 @@ export default function Work() {
               <Icon name="arrowUpRight" />
             </a>
           </div>
+          <DemoVideo id="keel-and-crown-demo" video={keelAndCrown.video} />
         </article>
 
         <div className="earlier">
