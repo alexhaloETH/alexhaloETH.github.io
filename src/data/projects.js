@@ -66,6 +66,20 @@ export const dungeonForge = {
   },
 };
 
+export const keelAndCrown = {
+  id: 'keel-and-crown',
+  title: 'Keel & Crown',
+  role: 'Physics vehicle sandbox in Unity 6, my current project',
+  status: 'In development',
+  period: 'Since November 2026',
+  paragraphs: [
+    'Airships and wagons built from swappable parts. Every hull is a physics body with sockets, and each sail, lift cell, engine and wheel pushes from where it sits, so listing, sag and swing come out of the physics rather than special-case code.',
+    'Working so far: flight through a procedural wind field, a drivable wagon, walking the deck, helm and cannon stations, part damage and boarding between vehicles. Headless test scenarios drive the vehicles and log telemetry for tuning.',
+  ],
+  stack: ['Unity 6', 'C#', 'URP', 'Rigidbody physics', 'Input System'],
+  link: { label: 'Follow the code', href: 'https://github.com/alexhaloETH/keel-and-crown' },
+};
+
 export const earlierWork = [
   { name: 'Squad AI', meta: 'Unity, C#', href: 'https://github.com/alexhaloETH/AT_SquadAI_Unity' },
   { name: 'Mesh destruction', meta: 'ShaderLab', href: 'https://github.com/alexhaloETH/Mesh_Destruction_AT' },

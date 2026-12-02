@@ -1,4 +1,4 @@
-import { dungeonForge, earlierWork, featured } from '@data/projects';
+import { dungeonForge, earlierWork, featured, keelAndCrown } from '@data/projects';
 import { profile } from '@data/profile';
 import DemoVideo from './DemoVideo';
 import { Icon } from './Icon';
@@ -97,6 +97,31 @@ export default function Work() {
             </a>
           </div>
           <DemoVideo id="dungeon-forge-demo" video={dungeonForge.video} />
+        </article>
+
+        <article className="feature" aria-labelledby="keel-and-crown-title">
+          <div className="feature-body">
+            <p className="meta">
+              <span className="chip chip-quiet">{keelAndCrown.status}</span>
+              <span className="label">{keelAndCrown.period}</span>
+            </p>
+            <h3 id="keel-and-crown-title" className="feature-title">
+              {keelAndCrown.title}
+            </h3>
+            <p className="feature-role">{keelAndCrown.role}</p>
+            {keelAndCrown.paragraphs.map((text) => (
+              <p key={text.slice(0, 32)}>{text}</p>
+            ))}
+            <ul className="tags" aria-label="Stack">
+              {keelAndCrown.stack.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            <a className="btn btn-ghost" href={keelAndCrown.link.href} target="_blank" rel="noopener noreferrer">
+              {keelAndCrown.link.label}
+              <Icon name="arrowUpRight" />
+            </a>
+          </div>
         </article>
 
         <div className="earlier">
