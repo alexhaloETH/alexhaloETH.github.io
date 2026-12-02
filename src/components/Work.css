@@ -73,10 +73,16 @@
   height: var(--space-3);
 }
 
-.chip-quiet {
-  color: var(--text-primary);
+.chip-open {
+  color: var(--status-open);
   background: none;
-  border-color: var(--line-control);
+  border-color: var(--status-open);
+}
+
+.chip-building {
+  color: var(--status-building);
+  background: none;
+  border-color: var(--status-building);
 }
 
 .feature-title {

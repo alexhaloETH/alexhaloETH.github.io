@@ -5,7 +5,7 @@
 :root {
   color-scheme: dark;
 
-  /* Primitives: near-black with a cold cast, steel greys, one ion blue. */
+  /* Primitives: near-black with a cold cast, steel greys, one ion blue, plus mint and amber for project status. */
   --void-950: #03050a;
   --void-900: #070a11;
   --void-850: #0a0e16;
@@ -19,6 +19,8 @@
   --white: #f8fafc;
   --ion-400: #7cc4ff;
   --ion-300: #a9d9ff;
+  --mint-400: #7ee0b0;
+  --amber-400: #f2c46d;
 
   /* Surfaces */
   --surface-page: var(--void-950);
@@ -36,6 +38,8 @@
   --text-accent: var(--ion-400);
   --text-on-action: var(--void-950);
   --text-bright: var(--white);
+  --status-open: var(--mint-400);
+  --status-building: var(--amber-400);
 
   /* Actions and lines */
   --action-primary: var(--steel-100);

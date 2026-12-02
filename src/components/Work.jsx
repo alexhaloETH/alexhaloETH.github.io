@@ -81,7 +81,7 @@ export default function Work() {
         <article className="feature feature-alt" aria-labelledby="dungeon-forge-title">
           <div className="feature-body">
             <p className="meta">
-              <span className="chip chip-quiet">{dungeonForge.status}</span>
+              <span className="chip chip-open">{dungeonForge.status}</span>
               <span className="label">{dungeonForge.period}</span>
             </p>
             <h3 id="dungeon-forge-title" className="feature-title">
@@ -102,7 +102,7 @@ export default function Work() {
         <article className="feature feature-alt" aria-labelledby="keel-and-crown-title">
           <div className="feature-body">
             <p className="meta">
-              <span className="chip chip-quiet">{keelAndCrown.status}</span>
+              <span className="chip chip-building">{keelAndCrown.status}</span>
               <span className="label">{keelAndCrown.period}</span>
             </p>
             <h3 id="keel-and-crown-title" className="feature-title">
