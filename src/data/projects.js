@@ -78,6 +78,14 @@ export const keelAndCrown = {
   ],
   stack: ['Unity 6', 'C#', 'URP', 'Rigidbody physics', 'Input System'],
   link: { label: 'Follow the code', href: 'https://github.com/alexhaloETH/keel-and-crown' },
+  video: {
+    src: '/media/keel-and-crown.mp4',
+    poster: '/media/keel-and-crown-poster.jpg',
+    width: 960,
+    height: 540,
+    label: 'Keel & Crown collision tests: a Skiff ramming a wagon, a wagon T-bone and a Skiff landing on a wagon',
+    caption: 'Rendered from the automated collision tests: a ram, a T-bone and a landing. 13 seconds, no sound.',
+  },
 };
 
 export const earlierWork = [

@@ -100,6 +100,7 @@ export default function Work() {
         </article>
 
         <article className="feature" aria-labelledby="keel-and-crown-title">
+          <DemoVideo id="keel-and-crown-demo" video={keelAndCrown.video} />
           <div className="feature-body">
             <p className="meta">
               <span className="chip chip-quiet">{keelAndCrown.status}</span>
